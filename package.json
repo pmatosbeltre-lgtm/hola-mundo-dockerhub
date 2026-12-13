@@ -1,0 +1,11 @@
+{
+  "name": "hola-mundo-docker",
+  "version": "1.0.0",
+  "description": "App web Hola Mundo para practica DevOps con Docker",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "author": "Waldin Ceballos Ramirez",
+  "license": "MIT"
+}
